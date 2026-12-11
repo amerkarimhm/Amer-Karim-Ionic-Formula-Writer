@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-ionic-formula",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ionic formula writer: cross the charges, bracket polyatomic groups, name the compound and give its formula mass, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
